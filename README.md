@@ -81,3 +81,7 @@ We use [Weblate](https://hosted.weblate.org/projects/frigate-nvr/) to support la
 ---
 
 **Copyright © 2026 Frigate, Inc.**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
